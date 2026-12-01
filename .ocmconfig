@@ -1,0 +1,8 @@
+type: generic.config.ocm.software/v1
+configurations:
+  - type: oci.config.ocm.software/v1
+    aliases:
+      local-registry:
+        type: OCIRegistry/v1
+        baseUrl: localhost:5002
+        scheme: http

@@ -1,0 +1,22 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "container",
+      "name": "nginx-image",
+      "version": "1.14.2"
+    }
+  },
+  "components": [
+    {"type": "library", "name": "openssl",   "version": "1.1.0l",          "purl": "pkg:deb/debian/openssl@1.1.0l"},
+    {"type": "library", "name": "libssl1.1", "version": "1.1.0l-1~deb9u6", "purl": "pkg:deb/debian/libssl1.1@1.1.0l-1~deb9u6"},
+    {"type": "library", "name": "libc6",     "version": "2.24-11+deb9u4",  "purl": "pkg:deb/debian/libc6@2.24-11+deb9u4"},
+    {"type": "library", "name": "libpcre3",  "version": "2:8.39-3",        "purl": "pkg:deb/debian/libpcre3@2:8.39-3"},
+    {"type": "library", "name": "zlib1g",    "version": "1:1.2.8.dfsg-5",  "purl": "pkg:deb/debian/zlib1g@1:1.2.8.dfsg-5"},
+    {"type": "library", "name": "curl",      "version": "7.52.1-5+deb9u16","purl": "pkg:deb/debian/curl@7.52.1-5+deb9u16"},
+    {"type": "library", "name": "bash",      "version": "4.4-5",            "purl": "pkg:deb/debian/bash@4.4-5"},
+    {"type": "library", "name": "apt",       "version": "1.4.11",           "purl": "pkg:deb/debian/apt@1.4.11"}
+  ]
+}

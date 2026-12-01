@@ -1,0 +1,15 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.4",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "container",
+      "name": "podinfo-chart",
+      "version": "6.7.0"
+    }
+  },
+  "components": [
+    {"type": "library", "name": "ghcr.io/stefanprodan/podinfo", "version": "6.7.0", "purl": "pkg:oci/podinfo@6.7.0"}
+  ]
+}
