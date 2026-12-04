@@ -10,10 +10,9 @@ trivy image \
   --output work/scan/nginx-image.sarif.json \
   nginx:1.14.2 2>/dev/null
 
-# Trivy: scan kubectl SBOM; VEX suppresses not-affected findings
+# Trivy: scan kubectl SBOM
 trivy sbom \
   --format sarif --no-progress \
-  --vex work/attestations/kubectl-vex.json \
   --output work/scan/kubectl.sarif.json \
   work/attestations/kubectl-sbom.cdx.json 2>/dev/null || true
 

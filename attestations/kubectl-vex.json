@@ -4,5 +4,41 @@
   "author": "govulncheck",
   "version": 1,
   "tooling": "govulncheck — no reachable paths found",
-  "statements": []
+  "statements": [
+    {
+      "vulnerability": { "name": "CVE-2020-29652" },
+      "products": [{"@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20201016220609-9e8e0b390897"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "kubectl does not run an SSH server; the vulnerable ssh.ServerConfig code path is never reached"
+    },
+    {
+      "vulnerability": { "name": "CVE-2021-43565" },
+      "products": [{"@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20201016220609-9e8e0b390897"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "kubectl does not run an SSH server; the vulnerable handshake path is never reached"
+    },
+    {
+      "vulnerability": { "name": "CVE-2022-27191" },
+      "products": [{"@id": "pkg:golang/golang.org/x/crypto@v0.0.0-20201016220609-9e8e0b390897"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "kubectl does not run an SSH server; the deprecated host-key algorithm path is never reached"
+    },
+    {
+      "vulnerability": { "name": "CVE-2021-33194" },
+      "products": [{"@id": "pkg:golang/golang.org/x/net@v0.0.0-20201110031124-69a78807bb2b"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "kubectl does not parse attacker-controlled HTML; the vulnerable infinite-loop in html.Parse is never reached"
+    },
+    {
+      "vulnerability": { "name": "CVE-2021-44716" },
+      "products": [{"@id": "pkg:golang/golang.org/x/net@v0.0.0-20201110031124-69a78807bb2b"}],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "kubectl is an HTTP client only; it does not run an HTTP/2 server and cannot be subjected to unbounded header table growth"
+    }
+  ]
 }
